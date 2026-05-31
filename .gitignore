@@ -1,0 +1,82 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Visual Studio / .NET
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+bin/
+obj/
+publish/
+TestResults/
+
+# NuGet / packages
+*.nupkg
+packages/
+project.lock.json
+
+# Build outputs
+*.dll
+*.exe
+*.app
+*.log
+
+# Rider / IDEs
+.idea/
+*.iml
+
+# Node / Angular
+node_modules/
+dist/
+build/
+.angular/
+.angular/cache/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Docker override files
+docker-compose.override.yml
+
+# Docker artifacts
+docker-compose.*.yml
+
+# Coverage / test output
+coverage/
+.nyc_output/
+
+# Temporary / editor files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ensure Migrations folders are NOT ignored
+!Migrations/
+!Migrations/**
+!*/Migrations/
+!*/Migrations/**
